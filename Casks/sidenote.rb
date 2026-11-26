@@ -1,6 +1,6 @@
 cask "sidenote" do
-  version "0.1.47"
-  sha256 "90fe677db77bc5b75603c4a0977fda6872df23af926e6aed4178625cc9f7fd4f"
+  version "0.1.48"
+  sha256 "32b262f6d257df75dc7ccacabcce230e9e05190db122ac08425bc71472bded72"
 
   url "https://benedictshegog.xyz/downloads/Sidenote_#{version}_aarch64.dmg"
   name "Sidenote"
